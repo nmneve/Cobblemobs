@@ -3,13 +3,13 @@
 	"id": "cobblemobs",
 	"version": "${version}",
 	"name": "Cobblemobs",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Cobblemobs is a client-side side mod for Cobblemon that replaces vanilla minecraft mobs with flavorful Pokemon equivalents.",
 	"authors": [
-		"Me!"
+		"Justicus"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/nmneve/Cobblemobs"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/cobblemobs/icon.png",
