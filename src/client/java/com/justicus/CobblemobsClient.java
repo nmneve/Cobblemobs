@@ -24,14 +24,30 @@ public class CobblemobsClient implements ClientModInitializer {
 						id("animations/electrode.animation.json"),
 						"animation.electrode.ground_idle",
 						"animation.electrode.ground_walk"
+				),
+				new MobReplacement<>(
+						EntityType.ZOMBIE,
+						id("geo/parasect.geo.json"),
+						id("textures/parasect.png"),
+						id("animations/parasect.animation.json"),
+						"animation.parasect.ground_idle",
+						"animation.parasect.ground_walk"
 //				),
 //				new MobReplacement<>(
-//						EntityType.ZOMBIE,
-//						id("geo/zombie.geo.json"),
-//						id("textures/zombie_replacement.png"),
-//						id("animations/zombie.animation.json"),
-//						"animation.zombie.idle",
-//						"animation.zombie.walk"
+//						EntityType.SKELETON,
+//						id("geo/decidueye.geo.json"),
+//						id("textures/decidueye.png"),
+//						id("animations/decidueye.animation.json"),
+//						"animation.decidueye.ground_idle",
+//						"animation.decidueye.ground_walk"
+				),
+				new MobReplacement<>(
+						EntityType.SPIDER,
+						id("geo/galvantula.geo.json"),
+						id("textures/galvantula.png"),
+						id("animations/galvantula.animation.json"),
+						"animation.galvantula.ground_idle",
+						"animation.galvantula.ground_walk"
 				)
 		);
 

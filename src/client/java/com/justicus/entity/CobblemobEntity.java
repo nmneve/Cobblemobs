@@ -37,11 +37,8 @@ public class CobblemobEntity<T extends LivingEntity> implements GeoReplacedEntit
                 "controller",
                 0, // transition delay
                 state -> {
-                    if (state.isMoving()) {
-                        state.setAndContinue(RawAnimation.begin().thenLoop("animation.electrode.ground_walk"));
-                    } else {
-                        state.setAndContinue(RawAnimation.begin().thenLoop("animation.electrode.ground_idle"));
-                    }
+                    String clip = state.isMoving() ? desc.walkAnimName : desc.idleAnimName;
+                    state.setAndContinue(RawAnimation.begin().thenLoop(clip));
                     return PlayState.CONTINUE;
                 }
         ));
