@@ -43,6 +43,4 @@ public class CobblemobEntity<T extends LivingEntity> implements GeoReplacedEntit
                 }
         ));
     }
-
-
 }

@@ -34,20 +34,12 @@ public class CobblemobsClient implements ClientModInitializer {
 						"animation.parasect.ground_walk"
 //				),
 //				new MobReplacement<>(
-//						EntityType.SKELETON,
-//						id("geo/decidueye.geo.json"),
-//						id("textures/decidueye.png"),
-//						id("animations/decidueye.animation.json"),
-//						"animation.decidueye.ground_idle",
-//						"animation.decidueye.ground_walk"
-				),
-				new MobReplacement<>(
-						EntityType.SPIDER,
-						id("geo/galvantula.geo.json"),
-						id("textures/galvantula.png"),
-						id("animations/galvantula.animation.json"),
-						"animation.galvantula.ground_idle",
-						"animation.galvantula.ground_walk"
+//						EntityType.SPIDER,
+//						id("geo/galvantula.geo.json"),
+//						id("textures/galvantula.png"),
+//						id("animations/galvantula.animation.json"),
+//						"animation.galvantula.ground_idle",
+//						"animation.galvantula.ground_walk"
 				)
 		);
 
